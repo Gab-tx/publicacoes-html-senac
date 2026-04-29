@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 01</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="fonts/Vogue.ttf">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          titulo: ['PT Serif', 'serif'],
+          vogue: ['Vogue', 'serif'],
+          roboto: ['Roboto', 'sans-serif']
+        }
+      }
+    }
+  }
+</script>
+
+</head>
+<body>
+    <!-- Nav -->
+    <header class="sticky bg-white w-full top-0 z-10 mx-auto px-6 py-2 flex justify-between items-center">
+        <div class="flex">
+            <span class="text-3xl font-bold px-1">\</span>
+            <h1 class="text-4xl font-bold font-vogue">Stylesource</h1>
+        </div>
+        
+        <nav class="hidden md:flex gap-6 text-gray-300 mr-14">
+            <a href="#hero" class="text-black font-medium font-roboto hover:text-gray-200">Home</a>
+            <a href="#journal" class="text-black font-medium font-roboto hover:text-gray-200">Sobre</a>
+            <a href="#contato" class="text-black font-medium font-roboto hover:text-gray-200">Contato</a>
+        </nav>
+        <button class="md:hidden">☰</button>
+    </header>
+
+    <!-- Section Hero -->
+    <section id="hero" class="bg-slate-200 relative">
+        <!-- Background -->
+        <div class="absolute inset-0">
+            <img src="bg-clouds.png" class="w-full h-full object-cover opacity-10">
+        </div>
+
+        <!-- Conteúdo -->
+        <div class="relative max-w-6xl mx-auto px-6 py-24 flex flex-col md:flex-row items-center gap-10">
+            <div class="flex-1">
+                <h1 class="font-vogue text-7xl md:text-7xl font-bold text-gray-800 leading-tight">
+                    Construa interfaces rápidas com TailWind CSS
+                </h1>
+
+                <p class="font-vogue mt-4 text-gray-600 text-lg">
+                    Crie layouts modernos sem sair do HTML. Produtividade e controle total.
+                </p>
+
+                <!-- Buttons -->
+                <div class="mt-6 flex gap-4">
+                    <!-- CTA -->
+                    <button class="font-roboto px-6 py-2 bg-blue-600 border border-blue-500 rounded-lg shadow hover:bg-blue-500 font-medium text-white transition">
+                        Começar agora
+                    </button>
+
+                    <button class="font-roboto px-6 py-3 bg-gray-200 border border-gray-400 font-medium rounded-lg hover:bg-gray-100 transition">
+                        Ver mais
+                    </button>
+                </div>
+            </div>
+
+            <!-- Imagem -->
+            <div class="flex-1">
+                <img src="taildwind.png"
+                    alt="Hero image" class="w-full rounded-lg shadow-lg">
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Journal -->
+    <section id="journal" class="bg-[#f8f5f0] relative text-gray-900 py-16 px-6">
+        <div class="max-w-4xl mx-auto">
+            <!-- Título -->
+            <h2 class="font-vogue text-7xl font-bold border-b-4 pb-4 mb-10 mt-10">
+                Sobre nós
+            </h2>
+
+            <!--Grid estilo jornal-->
+            <div class="grid grid-cols-1 md:grid-cols-3 md:grid-rows-2 gap-6">
+
+                <!--Primeiro artigo-->
+                <article class="col-span-2">
+                    <h3 class="text-3xl font-vogue mb-4">
+                    </h3>
+                    <p class="font-roboto text-lg leading-relaxed text-gray-700 mb-4 max-w-lg italic">
+                        Somos uma empresa que acredita que bons sistemas não começam no código,
+                        começam na compreensão profunda de quem vai usá-los.<br>
+                        Nascemos com o propósito de transformar ideias em experiências 
+                        digitais sólidas, funcionais e inteligentes. <br>
+                        Atuamos no design e desenvolvimento de sistemas 
+                        e sites que não apenas “funcionam”, mas fazem sentido: para o negócio, para o usuário e para o futuro.
+                    </p>
+                </article>
+
+                <!--Primeiro artigo-->
+                <article class="col-span-2">
+                    <h3 class="text-3xl font-vogue mb-4">
+                    </h3>
+                    <p class="font-roboto text-lg text-gray-700 leading-relaxed mb-4 max-w-lg italic">
+                    Unimos estratégia, design e tecnologia para criar soluções que resolvem problemas reais. <br> 
+                    Cada projeto é tratado como único, investigamos, questionamos, simplificamos e construímos com precisão.
+                    Evitamos excessos, valorizamos a clareza e buscamos eficiência em cada detalhe.
+                    Acreditamos que um bom sistema é aquele que desaparece, porque tudo simplesmente flui.
+                    Mais do que entregar produtos digitais, projetamos estruturas que sustentam crescimento, organização e inovação.
+                    </p>
+                </article>
+
+                <!--Coluna Lateral-->
+                <aside class="col-start-3 row-start-1 row-span-2 space-y-6 border-l pl-6">
+                    <div class="mb-12">
+                        <h4 class="font-vogue text-xl mb-2">Nota</h4>
+                        <p class="text-sm leading-relaxed">
+                            Pequenos textos, pensamentos ou notas rápidas...
+                        </p>
+                    </div>
+
+                    <div>
+                        <h4 class="font-vogue text-xl mb-2">Outro tópico</h4>
+                        <p class="text-sm"> Conteúdo complementar</p>
+                    </div>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+    <!--Contato-->
+    <section id="contato" class="grid grid-cols-6 grid-rows-2 bg-gradient-to-b from-[#f8f5f0] via-black to-black text-white py-6 px-4">
+
+        <div class="col-start-3 col-span-2">
+            <h2 class="text-8xl font-medium font-vogue text-center mt-24">Contato</h2>
+        </div>
+
+        <div class="row-start-2 col-start-3 col-span-2 p-10 border border-white max-w-4xl">
+            <form class="space-y-6">
+                <input type="text" placeholder="Nome" class="w-full bg-transparent border-b border-white focus:outline-none py-2"/>
+                <input type="email" placeholder="Email" class="w-full bg-transparent border-b border-white focus:outline-none py-2"/>
+                <textarea placeholder="Mensagem" class="w-full bg-transparent border-b border-white focus:outline-none py-2"></textarea>
+            
+                <button class="border border-white px-6 py-2 hover:bg-white hover:text-black transition">
+                    Enviar
+                </button>
+            </form>
+        </div>
+    </section>
+    
+</body>
+</html>
